@@ -3,6 +3,10 @@ from datetime import datetime, timezone
 from picamera2 import Picamera2
 from dateutil import tz
 from suntime import Sun, SunTimeException
+import os
+
+directory = "/home/kylen/Developer/BirdIdentifier/Images"
+os.chdir(directory)
 
 cambridge_lat = 52.2
 cambridge_lon = 0.12
